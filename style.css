@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+}
+
+.NP-Header h1{
+    font-family: 'snell roundhand', cursive;
+    font-weight: normal;
+    font-size: 60px;
+    text-align: center;
+}
+/* .navbar{
+    border: 5px solid black;
+    display:block;
+    margin-right: 40px;
+    margin-left: 40px;
+
+} */
+.navlist{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    border: 3px solid black;
+    margin:0;
+    padding:30px;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: 'futura';
+}
+.navlist a{
+    text-decoration: none;
+    color: black;
+}
+
+.demo{
+    display:grid;
+    grid-template-areas: "header header header"
+                         "nav nav nav"
+                         "story-1 story-2 story-3"
+                         "story-4 story-5 story-5"
+                        ;
+}
